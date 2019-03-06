@@ -2,10 +2,10 @@
 
 ## 1. 	Introducción.
 ### 1.1	 ¿Qué es reconocimiento de patrones?
-1.2	 Un ejemplo práctico
-1.3	 Formulación de problemas de reconocimiento de patrones
-1.4	 Sistemas de reconocimiento de patrones
-1.5	 Conceptos básicos
+### 1.2	 Un ejemplo práctico
+### 1.3	 Formulación de problemas de reconocimiento de patrones
+### 1.4	 Sistemas de reconocimiento de patrones
+### 1.5	 Conceptos básicos
 
 ## 2.	Extracción de características
 2.1	 Características geométricas
