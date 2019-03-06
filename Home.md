@@ -2,6 +2,8 @@
 
 ## 0. 	Líneas generales
 ### 0.1	 Presentación del curso
+* Programa del curso
+* Proyecto
 ### 0.2	 Evaluación del Curso
 
 
