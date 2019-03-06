@@ -12,7 +12,8 @@
 ### 1.1	 ¿Qué es reconocimiento de patrones?
 * Definiciones [[PPT]](http://dmery.ing.puc.cl)
 ### 1.2	 Un ejemplo práctico*
-* Separación entre naranjas y mandarinas
+* Separación entre naranjas y mandarinas [[PPT]](http://dmery.ing.puc.cl)
+* Separación entre letra T y letra Y [[Matlab]](http://dmery.ing.puc.cl)
 ### 1.3	 Formulación de problemas de reconocimiento de patrones
 ### 1.4	 Sistemas de reconocimiento de patrones
 ### 1.5	 Conceptos básicos
