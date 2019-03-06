@@ -5,11 +5,14 @@
 * Programa del curso
 * Proyecto
 ### 0.2	 Evaluación del Curso
+[dmer](http://dmery.ing.puc.cl)
 
 
 ## 1. 	Introducción
 ### 1.1	 ¿Qué es reconocimiento de patrones?
-### 1.2	 Un ejemplo práctico
+* Definiciones [[PPT]](http://dmery.ing.puc.cl)
+### 1.2	 Un ejemplo práctico*
+* Separación entre naranjas y mandarinas
 ### 1.3	 Formulación de problemas de reconocimiento de patrones
 ### 1.4	 Sistemas de reconocimiento de patrones
 ### 1.5	 Conceptos básicos
