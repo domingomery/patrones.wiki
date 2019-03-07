@@ -1,6 +1,11 @@
 # Reconocimiento de Patrones
 
 ## 0. 	Líneas generales
+## 1. 	Introducción
+
+
+
+## 0. 	Líneas generales
 ### 0.1	 Presentación del curso
 * Programa del curso [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap00_Lineas_Generales/program/PAT00_Presentacion.pptx)
 ### 0.2	 Proyecto del curso
