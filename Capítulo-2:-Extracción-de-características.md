@@ -1,7 +1,8 @@
 ## 2.	Extracción de características
 * Funciones de extracción de características en Balu [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/presentations/PAT02_FX_Balu.pptx)			
 
-_Las imágenes usadas en los ejemplos se encuentran en este_ [directorio](https://github.com/domingomery/patrones/tree/master/clases/Cap02_Extraccion_de_Caracteristicas/images)
+
+**Las imágenes usadas en los ejemplos se encuentran en este** [directorio](https://github.com/domingomery/patrones/tree/master/clases/Cap02_Extraccion_de_Caracteristicas/images)
 
 
 ### 2.1	 Características geométricas
