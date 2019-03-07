@@ -2,10 +2,9 @@
 
 ## 0. 	Líneas generales
 ### 0.1	 Presentación del curso
-* Programa del curso
-* Proyecto
-### 0.2	 Evaluación del Curso
-[dmer](http://dmery.ing.puc.cl)
+* Programa del curso [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap00_Lineas_Generales/program/PAT00_Presentacion.pptx)
+### 0.1	 Proyecto del curso
+* Proyecto [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap00_Lineas_Generales/program/PAT00_Proyecto.pptx)
 
 
 ## 1. 	Introducción
