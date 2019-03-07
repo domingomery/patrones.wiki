@@ -3,19 +3,30 @@
 ## 0. 	Líneas generales
 ### 0.1	 Presentación del curso
 * Programa del curso [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap00_Lineas_Generales/program/PAT00_Presentacion.pptx)
-### 0.1	 Proyecto del curso
-* Proyecto [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap00_Lineas_Generales/program/PAT00_Proyecto.pptx)
+### 0.2	 Proyecto del curso
+* Descripción del proyecto [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap00_Lineas_Generales/program/PAT00_Proyecto.pptx)
+
+### 0.3	 Bibliografía
+* Lectura complementaria [[PDF]](https://github.com/domingomery/patrones/blob/master/clases/Cap00_Lineas_Generales/books/Elements_of_Statistical_Learning.pdf)
+* Libro del curso [[download]](http://link.springer.com/book/10.1007%2F978-3-319-20747-6)
+
+
 
 
 ## 1. 	Introducción
 ### 1.1	 ¿Qué es reconocimiento de patrones?
-* Definiciones [[PPT]](http://dmery.ing.puc.cl)
+* Definiciones [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/presentations/PAT01_Definiciones.pptx)
+* Vision humana / Vision por computador [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/presentations/PAT01_Chihuahua_or_Muffin.pptx)
+* Ejercicio vision humana [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/presentations/PAT01_EjercicioReconocimiento.pptx)
 ### 1.2	 Un ejemplo práctico*
-* Separación entre naranjas y mandarinas [[PPT]](http://dmery.ing.puc.cl)
+* Separación entre naranjas y mandarinas [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/presentations/PAT01_EjemploMandarinas.pptx)
 * Separación entre letra T y letra Y [[Matlab]](http://dmery.ing.puc.cl)
-### 1.3	 Formulación de problemas de reconocimiento de patrones
+### 1.3	 Formulación de problemas de reconocimiento de patrones [[Apuntes]]
+(https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/presentations/PAT01_FormulacionMetodologia.pdf)
 ### 1.4	 Sistemas de reconocimiento de patrones
+* Separación entre naranjas y mandarinas [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/presentations/PAT01_PR_Methodology.pptx)
 ### 1.5	 Conceptos básicos
+* Lectura complementaria [[PDF]]https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/papers/Jain_StatisticalPatternRecognition_2000.pdf)
 
 ## 2.	Extracción de características
 ### 2.1	 Características geométricas
