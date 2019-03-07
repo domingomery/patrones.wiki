@@ -21,12 +21,13 @@
 ### 1.2	 Un ejemplo práctico*
 * Separación entre naranjas y mandarinas [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/presentations/PAT01_EjemploMandarinas.pptx)
 * Separación entre letra T y letra Y [[Matlab]](http://dmery.ing.puc.cl)
-### 1.3	 Formulación de problemas de reconocimiento de patrones [[Apuntes]]
+### 1.3	 Formulación de problemas de reconocimiento de patrones 
+* Formulación metodológica [[Apuntes]]
 (https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/presentations/PAT01_FormulacionMetodologia.pdf)
 ### 1.4	 Sistemas de reconocimiento de patrones
 * Separación entre naranjas y mandarinas [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/presentations/PAT01_PR_Methodology.pptx)
 ### 1.5	 Conceptos básicos
-* Lectura complementaria [[PDF]]https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/papers/Jain_StatisticalPatternRecognition_2000.pdf)
+* Lectura complementaria [[PDF]](https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/papers/Jain_StatisticalPatternRecognition_2000.pdf)
 
 ## 2.	Extracción de características
 ### 2.1	 Características geométricas
