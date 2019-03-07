@@ -20,7 +20,9 @@
 * Ejercicio vision humana [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/presentations/PAT01_EjercicioReconocimiento.pptx)
 ### 1.2	 Un ejemplo práctico
 * Separación entre naranjas y mandarinas [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/presentations/PAT01_EjemploMandarinas.pptx)
-* Separación entre letra T y letra Y [[Matlab]](http://dmery.ing.puc.cl)
+* Separación entre letra T y letra Y [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/matlab/PAT01_GeoFeatures_TY.m)
+[[Imagen de Entrenamiento]](https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/matlab/TY_train.png)
+[[Imagen de Test]](https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/matlab/TY_test.png)
 ### 1.3	 Formulación de problemas de reconocimiento de patrones 
 * Formulación metodológica [[Apuntes]](https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/presentations/PAT01_FormulacionMetodologia.pdf)
 ### 1.4	 Sistemas de reconocimiento de patrones
