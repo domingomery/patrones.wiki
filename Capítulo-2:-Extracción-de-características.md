@@ -43,6 +43,7 @@
 * Ejemplo: Detección de keypoionts usando SIFT [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/matlab/PAT02_SIFT_DoG_Keypoints.m)
 
 ### 2.4	 Normalización de características
+* Ejemplo: Normalización usando min-max y zero-mean [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/matlab/PAT02_Normalization.m)
 
 
 
