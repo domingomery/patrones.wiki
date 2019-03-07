@@ -1,5 +1,9 @@
 
 ## 1. 	Introducción
+
+**Las imágenes usadas en los ejemplos se encuentran en este** [directorio](https://github.com/domingomery/patrones/tree/master/clases/Cap01_Introduccion/images)
+
+
 ### 1.1	 ¿Qué es reconocimiento de patrones?
 * Definiciones [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/presentations/PAT01_Definiciones.pptx)
 * Vision humana / Vision por computador [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/presentations/PAT01_Chihuahua_or_Muffin.pptx)
