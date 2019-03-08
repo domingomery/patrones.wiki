@@ -9,7 +9,7 @@
 6. [Clustering](https://github.com/domingomery/patrones/wiki/Cap%C3%ADtulo-6:-Clustering)
 7. [Aplicaciones](https://github.com/domingomery/patrones/wiki/Cap%C3%ADtulo-7:-Aplicaciones)
 
-# Contenido del Curso
+# Planificación de las Clases
 
 ### Clase 01: Ma. 12/03/18 (Secciones 0.1, 0.2, 0.3, 1.1, 1.2)
 * Programa del curso [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap00_Lineas_Generales/program/PAT00_Presentacion.pptx)
