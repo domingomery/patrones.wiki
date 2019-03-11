@@ -1,5 +1,9 @@
 ## 3.	Selección de características
 
+**Las imágenes usadas en los ejemplos se encuentran en este** [directorio](https://github.com/domingomery/patrones/tree/master/clases/Cap03_Seleccion_de_Caracteristicas/images)
+
+**Los datos usados en los ejemplos se encuentran en este** [directorio](https://github.com/domingomery/patrones/tree/master/clases/Cap03_Seleccion_de_Caracteristicas/data)
+
 * Selección de características [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/presentations/PAT03_FeatureSelection_Intro.pptx)
 * Ejercicio de selección de características [[PDF]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/presentations/PAT03_EjercicioFeatureSelection.pdf)
 * Selección de características [[Paper]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/presentations/PAT03_FeatureSelection.pdf)
@@ -29,6 +33,5 @@
 
 ### 3.6  Búsqueda Branch & Bound
 * Branch and bound [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/presentations/PAT03_BranchAndBound.pptx)
-
 
 
