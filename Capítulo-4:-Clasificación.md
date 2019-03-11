@@ -9,7 +9,6 @@
 * Clasificador 2x1 usando curvas ROC [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_Classifier_2x1_ROC.m)
 * Clasificador 2x2 [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_Classifier_2x2.m)
 * Clasificador 2x2 usando curvas ROC [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_Classifier_2x2_ROC.m)
-* Clasificador de Bayes usando KDE [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_Classifier_Bayes_KDE.m)
 * Clasificador de distancia mínima [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_Classifier_dmin.m)
 * Clasificador LDA [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_Classifier_LDA.m)
 * Calsificador de redes neuronales [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_Classifier_NN.m)
@@ -30,6 +29,7 @@
 * Clasificador de distancia de Mahalanobis [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_Classifier_Maha.m)
 
 ### 4.5	 Clasificador de Bayes
+* Clasificador de Bayes usando KDE [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_Classifier_Bayes_KDE.m)
 * Estimador de PDF (probablility density function) [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_EstimationPDF.m)
 * Estimador de PDF en 2D (probablility density function) [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_EstimationPDF_2D.m)
 
