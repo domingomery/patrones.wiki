@@ -17,3 +17,6 @@
 * Separación entre naranjas y mandarinas [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/presentations/PAT01_PR_Methodology.pptx)
 ### 1.5	 Conceptos básicos
 * Lectura complementaria [[PDF]](https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/papers/Jain_StatisticalPatternRecognition_2000.pdf)
+
+### 1.6	 Normalización de características
+* Ejemplo: Normalización usando min-max y zero-mean [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/matlab/PAT01_Normalization.m)
