@@ -48,11 +48,15 @@
 
 ### Clase 07: Ma. 02/04/18 (Sección 2.2)
 * Descripción Toolbox Balu (Matlab) para la extracción de características [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/presentations/PAT02_FX_Balu.pptx) 
-* Descripción Toolbox Balu (PyBalu) para la extracción de características [[Python]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/python) 
 * Ejemplo: Verificación de caras [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/matlab/PAT02_LBP_FaceVerification.m)
+* Descripción Toolbox Balu (PyBalu) para la extracción de características [[Python]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/python) 
+* Descripción Toolbox Balu (PyBalu) para la selección de características [[Python]](https://github.com/domingomery/patrones/tree/master/clases/Cap03_Seleccion_de_Caracteristicas/python) 
 
 ### Clase 08: Ju. 04/04/18 (Sección 2.2)
-* Ejercicio: Reconocimiento de flechas (en grupos de 2 personas) [[PDF]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/presentations/PAT02_EjercicioFlechas.pdf) 
+* Ejercicio: Selección de características y Reconocimiento de flechas (en grupos de 2 personas) [[PDF]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/ejercicios/PAT03_Ejercicios_FX_FS.pdf)
+* Datos para el ejercicio de SFS [[DATOS1]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/data/DATOS1.mat)
+[[DATOS2]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/data/DATOS2.mat)
+* Imágenes para el ejercicio de Flechas [[Imágenes]](https://github.com/domingomery/patrones/tree/master/clases/Cap02_Extraccion_de_Caracteristicas/images/arrows)
 
 ### Clase 09: Ma. 09/04/18 (Sección 2.2)
 * Crossing Line Profile [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/presentations/PAT02_CrossingLineProfiles.pptx) [[Paper]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/papers/Mery_CrossingLineProfiles.pdf)
