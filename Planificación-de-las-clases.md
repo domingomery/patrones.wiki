@@ -53,7 +53,7 @@
 * Descripción Toolbox Balu (PyBalu) para la selección de características [[Python]](https://github.com/domingomery/patrones/tree/master/clases/Cap03_Seleccion_de_Caracteristicas/python) 
 
 ### Clase 08: Ju. 04/04/18 (Sección 2.2)
-* Toolbox Balu para el curso [[Python]](https://github.com/mbucchi/pybalu) [[Matlab]] (http://dmery.ing.puc.cl/index.php/balu/)
+* Toolbox Balu para el curso [[Python]](https://github.com/mbucchi/pybalu)[[Matlab]](http://dmery.ing.puc.cl/index.php/balu/)
 * Ejercicio: Selección de características y Reconocimiento de flechas (en grupos de 2 personas) [[PDF]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/ejercicios/PAT03_Ejercicios_FX_FS.pdf)
 * Datos para el ejercicio de SFS [[DATOS1]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/data/DATOS1.mat)
 [[DATOS2]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/data/DATOS2.mat)
