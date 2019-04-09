@@ -63,6 +63,11 @@
 [[Matlab]](https://github.com/domingomery/patrones/tree/master/clases/Cap03_Seleccion_de_Caracteristicas/matlab/arrows)
 * Solución para el ejercicio de SFS [[Python]](https://github.com/domingomery/patrones/tree/master/clases/Cap03_Seleccion_de_Caracteristicas/python/sfs_datos)
 [[Matlab]](https://github.com/domingomery/patrones/tree/master/clases/Cap03_Seleccion_de_Caracteristicas/matlab/sfs_datos)
-### Clase 09: Ma. 09/04/18 (Sección 2.2)
-* Crossing Line Profile [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/presentations/PAT02_CrossingLineProfiles.pptx) [[Paper]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/papers/Mery_CrossingLineProfiles.pdf)
-* Ejemplo: Detección de defectos usando Crossing line profile [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/matlab/PAT02_CLP.m)
+* Crossing Line Profile (opcional) [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/presentations/PAT02_CrossingLineProfiles.pptx) (opcional) [[Paper]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/papers/Mery_CrossingLineProfiles.pdf)
+* Ejemplo: Detección de defectos usando Crossing line profile (opcional) [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/matlab/PAT02_CLP.m)
+
+### Clase 09: Ma. 09/04/18 (Sección 3.2, 3.3, 3.4, 3.5, 3.6)
+* Matriz de covarianza [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/matlab/PAT03_CovarianceVisualization.m)
+* GUI Discriminante Fisher [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/matlab/PAT03_GUI_Fisher.m)[[GUI]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/matlab/PAT03_GUI_Fisher.fig)
+
+
