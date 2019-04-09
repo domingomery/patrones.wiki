@@ -47,7 +47,7 @@
 * Ejercicio sobre descriptores de Textura [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/presentations/PAT02_QuizTexturas.pptx) 
 
 ### Clase 07: Ma. 02/04/18 (Sección 2.2)
-* Toolbox Balu para el curso [[Python]](https://github.com/mbucchi/pybalu)[[Matlab]]
+* Toolbox Balu para el curso [[Python]](https://github.com/mbucchi/pybalu)[[Matlab]](http://dmery.ing.puc.cl/index.php/balu/)
 * Descripción Toolbox Balu (Matlab) para la extracción de características [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/presentations/PAT02_FX_Balu.pptx) 
 * Ejemplo: Verificación de caras [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/matlab/PAT02_LBP_FaceVerification.m)
 * Descripción Toolbox Balu (PyBalu) para la extracción de características [[Python]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/python) 
