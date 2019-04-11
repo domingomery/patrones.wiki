@@ -75,4 +75,4 @@
 * Branch and Bound [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/presentations/PAT03_BranchAndBound.pptx)
 
 ### Clase 10: Ju. 11/04/18 (Sección 3.2, 3.3, 3.4, 3.5, 3.6)
-* Diagrama de Selección de Características [[Apuntes]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/presentations/PAT03_Diagrama_General.pdf)[[PDF]]
+* Diagrama de Selección de Características [[Apuntes]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/presentations/PAT03_Diagrama_General.pdf)
