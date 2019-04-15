@@ -76,3 +76,12 @@
 
 ### Clase 10: Ju. 11/04/18 (Sección 3.2, 3.3, 3.4, 3.5, 3.6)
 * Diagrama de Selección de Características [[Apuntes]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/presentations/PAT03_Esquema_General.pdf)
+
+### Clase 10: Ju. 11/04/18 (Sección 3.1)
+* Principal Components Analysis (PCA) [[Apuntes]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/presentations/PAT03_PCA.pdf)
+* Ejemplo PCA en 2 dimensiones [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/matlab/PAT03_PCA_2D.m)
+* Ejemplo PCA en 5 dimensiones [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/matlab/PAT03_PCA_5D.m)
+* Compresión de datos usando PCA [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/matlab/PAT03_PCA_DataCompression.m)
+* Reconocimiento de caras usando LBP y PCA con 25 características [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/matlab/PAT03_PCA_FaceRecognition.m)
+
+
