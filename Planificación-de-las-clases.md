@@ -85,4 +85,4 @@
 * Reconocimiento de caras usando LBP y PCA con 25 características [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/matlab/PAT03_PCA_FaceRecognition.m)
 
 ### Clase 12: Ju. 18/04/18 (Secciones 3.1, 3.2 y 4.3)
-* Trabajo en grupo: realizar el problema de detección de caras de la Tarea 3 [[Enunciado]] (http://dmery.ing.puc.cl/index.php/teaching/patrones/tareas/)
+* Trabajo en grupo: realizar el problema de detección de caras de la Tarea 3 [[Enunciado]](http://dmery.ing.puc.cl/index.php/teaching/patrones/tareas/)
