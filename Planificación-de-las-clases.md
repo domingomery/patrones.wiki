@@ -86,6 +86,7 @@
 
 ### Clase 12: Ju. 18/04/18 (Secciones 3.1, 3.2 y 4.3)
 * Trabajo en grupo: realizar el problema de detección de caras de la Tarea 3 [[Enunciado]](http://dmery.ing.puc.cl/index.php/teaching/patrones/tareas/)
+* Solución [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_EjemploPCASFS.m) [[Python]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/python/PAT04_EjemploPCASFS.py)
 
 ### Clase 13: Ma. 23/04/18 (Secciones 4.1, 4.3 4.4 y 4.5)
 * Clasificador KNN - vecino más cercano [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/presentations/PAT04_KNN.pptx)
@@ -100,5 +101,4 @@
 * Ejemplo KNN 2x2 [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_Classifier_KNN_k2.m)
 * Ejemplo KNN (para encontrar mejor k) [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_Classifier_KNN_val.m)
 * Ejemplo con Bayes usando KDE 2x2 [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_Classifier_Classifier_Bayes_KDE.m)
-
 
