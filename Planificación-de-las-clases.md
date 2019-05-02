@@ -1,4 +1,4 @@
-### Clase 01: Ma. 12/03/18 (Secciones 0.1, 0.2, 0.3, 1.1, 1.2)
+### Clase 01: Ma. 12/03/19 (Secciones 0.1, 0.2, 0.3, 1.1, 1.2)
 * Programa del curso [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap00_Lineas_Generales/program/PAT00_Presentacion.pptx)
 * Descripción del proyecto [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap00_Lineas_Generales/program/PAT00_Proyecto.pptx)
 * Lectura complementaria [[PDF]](https://github.com/domingomery/patrones/blob/master/clases/Cap00_Lineas_Generales/books/Elements_of_Statistical_Learning.pdf)
@@ -6,7 +6,7 @@
 * Ejercicio vision humana [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/presentations/PAT01_EjercicioReconocimiento.pptx)
 * Separación entre naranjas y mandarinas [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/presentations/PAT01_EjemploMandarinas.pptx)
 
-### Clase 02: Ju. 14/03/18 (Secciones 1.2, 1.3, 1.4, 1.5, 1.6)
+### Clase 02: Ju. 14/03/19 (Secciones 1.2, 1.3, 1.4, 1.5, 1.6)
 * Vision humana / Vision por computador [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/presentations/PAT01_Chihuahua_or_Muffin.pptx)
 * Definiciones [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/presentations/PAT01_Definiciones.pptx)
 * Formulación metodológica [[Apuntes]](https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/presentations/PAT01_FormulacionMetodologia.pdf)
@@ -15,7 +15,7 @@
  [[imágenes]](https://github.com/domingomery/patrones/tree/master/clases/Cap01_Introduccion/images)
 * Normalización de características [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/matlab/PAT01_Normalization.m)
  
-### Clase 03: Ma. 19/03/18 (Secciones 1.4, 2.1)
+### Clase 03: Ma. 19/03/19 (Secciones 1.4, 2.1)
 * Esquema básico de reconocimiento de patrones [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap01_Introduccion/presentations/PAT01_PR_Methodologia.pptx)
 * Características geométricas [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/presentations/PAT02_GeometricFeatures.pptx) [[Paper]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/papers/PAT02_GeometricFeatures.pdf)		
 * Ejemplo: Características geométricas básicas [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/matlab/PAT02_BasicGeoFeatures.m)
@@ -27,12 +27,12 @@
 * Ejemplo: Reconocimiento de 9 y 6 [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/matlab/PAT02_GeoFeatures_96.m)
 * Ejemplo: Momentos de Hu [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/matlab/PAT02_HuMoments.m)
 
-### Clase 04: Ju. 24/03/18 (Sección 2.2)
+### Clase 04: Ju. 24/03/19 (Sección 2.2)
 * Características de intensidad [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/presentations/PAT02_IntensityFeatures.pptx) [[Paper]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/papers/PAT02_IntensityFeatures.pdf)		
 * Local Binary Patterns [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/presentations/PAT02_LocalBinaryPatterns.pptx)
 * Ejemplo: Reconocimiento de caras usando LBP [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/matlab/PAT02_FaceRecognition_simple.m)
 
-### Clase 05: Ma. 26/03/18 (Sección 2.2)
+### Clase 05: Ma. 26/03/19 (Sección 2.2)
 * Características de textura de Haralick [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/presentations/PAT02_HaralickTexture.pptx) [[Paper]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/papers/Haralick_Textures.pdf)		
 * Ejemplo: Reconocimiento de imágenes satelitales usando Haralick [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/matlab/PAT02_TexturesHaralick.m)
 * Ejercicio con base de datos de texturas [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/presentations/PAT02_Ejercicio_111_Texturas.pptx)	
@@ -43,17 +43,17 @@
 * Comparación de características de textura [[Paper]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/papers/Randen_ComparativeTextures.pdf)
 
 
-### Clase 06: Ju. 28/03/18 (Sección 2.2)
+### Clase 06: Ju. 28/03/19 (Sección 2.2)
 * Ejercicio sobre descriptores de Textura [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/presentations/PAT02_QuizTexturas.pptx) 
 
-### Clase 07: Ma. 02/04/18 (Sección 2.2)
+### Clase 07: Ma. 02/04/19 (Sección 2.2)
 * Toolbox Balu para el curso [[Python]](https://github.com/mbucchi/pybalu)[[Matlab]](http://dmery.ing.puc.cl/index.php/balu/)
 * Descripción Toolbox Balu (Matlab) para la extracción de características [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/presentations/PAT02_FX_Balu.pptx) 
 * Ejemplo: Verificación de caras [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/matlab/PAT02_LBP_FaceVerification.m)
 * Descripción Toolbox Balu (PyBalu) para la extracción de características [[Python]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/python) 
 * Descripción Toolbox Balu (PyBalu) para la selección de características [[Python]](https://github.com/domingomery/patrones/tree/master/clases/Cap03_Seleccion_de_Caracteristicas/python) 
 
-### Clase 08: Ju. 04/04/18 (Sección 2.2)
+### Clase 08: Ju. 04/04/19 (Sección 2.2)
 * Toolbox Balu para el curso [[Python]](https://github.com/mbucchi/pybalu)[[Matlab]](http://dmery.ing.puc.cl/index.php/balu/)
 * Ejercicio: Selección de características y Reconocimiento de flechas (en grupos de 2 personas) [[PDF]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/ejercicios/PAT03_Ejercicios_FX_FS.pdf)
 * Datos para el ejercicio de SFS [[DATOS1]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/data/DATOS1.mat)
@@ -66,7 +66,7 @@
 * Crossing Line Profile (opcional) [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/presentations/PAT02_CrossingLineProfiles.pptx) (opcional) [[Paper]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/papers/Mery_CrossingLineProfiles.pdf)
 * Ejemplo: Detección de defectos usando Crossing line profile (opcional) [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/matlab/PAT02_CLP.m)
 
-### Clase 09: Ma. 09/04/18 (Sección 3.2, 3.3, 3.4, 3.5, 3.6)
+### Clase 09: Ma. 09/04/19 (Sección 3.2, 3.3, 3.4, 3.5, 3.6)
 * Introducción a la Selección de Características [[Apuntes]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/presentations/PAT03_FeatureSelection_Intro.pdf)[[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/presentations/PAT03_FeatureSelection_Intro.pptx)[[Paper]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/presentations/PAT03_FeatureSelection.pdf)
 * Discriminante Fihser y Matrices de Covarianza [[Apuntes]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/presentations/PAT03_Fisher_Covarianzas.pdf)[[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/matlab/PAT03_CovarianceVisualization.m)
 * GUI Discriminante Fisher [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/matlab/PAT03_GUI_Fisher.m)[[GUI]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/matlab/PAT03_GUI_Fisher.fig)
@@ -74,21 +74,21 @@
 * Ejemplo SFS con 10 características [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/matlab/PAT03_SFS_10features.m)[[Data]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/matlab/fisherdata.mat)
 * Branch and Bound [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/presentations/PAT03_BranchAndBound.pptx)
 
-### Clase 10: Ju. 11/04/18 (Sección 3.2, 3.3, 3.4, 3.5, 3.6)
+### Clase 10: Ju. 11/04/19 (Sección 3.2, 3.3, 3.4, 3.5, 3.6)
 * Diagrama de Selección de Características [[Apuntes]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/presentations/PAT03_Esquema_General.pdf)
 
-### Clase 11: Ma. 16/04/18 (Sección 3.1)
+### Clase 11: Ma. 16/04/19 (Sección 3.1)
 * Principal Components Analysis (PCA) [[Apuntes]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/presentations/PAT03_PCA.pdf)
 * Ejemplo PCA en 2 dimensiones [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/matlab/PAT03_PCA_2D.m)
 * Ejemplo PCA en 5 dimensiones [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/matlab/PAT03_PCA_5D.m)
 * Compresión de datos usando PCA [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/matlab/PAT03_PCA_DataCompression.m)
 * Reconocimiento de caras usando LBP y PCA con 25 características [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap03_Seleccion_de_Caracteristicas/matlab/PAT03_PCA_FaceRecognition.m)
 
-### Clase 12: Ju. 18/04/18 (Secciones 3.1, 3.2 y 4.3)
+### Clase 12: Ju. 18/04/19 (Secciones 3.1, 3.2 y 4.3)
 * Trabajo en grupo: realizar el problema de detección de caras de la Tarea 3 [[Enunciado]](http://dmery.ing.puc.cl/index.php/teaching/patrones/tareas/)
 * Solución [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_EjemploPCASFS.m) [[Python]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/python/PAT04_EjemploPCASFS.py)
 
-### Clase 13: Ma. 23/04/18 (Secciones 4.1, 4.3 4.4 y 4.5)
+### Clase 13: Ma. 23/04/19 (Secciones 4.1, 4.3 4.4 y 4.5)
 * Clasificador KNN - vecino más cercano [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/presentations/PAT04_KNN.pptx)
 * Clasificador DMIN - distancia mínima [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/presentations/PAT04_dmin.pptx)
 * Apuntes sobre el Clasificador de Bayes [[Apuntes]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/presentations/PAT04_ApuntesBayes.pdf)
@@ -103,8 +103,17 @@
 * Ejemplo con Bayes usando KDE 2x2 [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_Classifier_Classifier_Bayes_KDE.m)
 
 
-### Clase 14: Ma. 30/04/18 (Secciones 4.6)
+### Clase 14: Ma. 30/04/19 (Secciones 4.6)
 * Introducción a SVM [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/presentations/PAT04_SVM.pptx)
 * Teoría sobre SVM [[Apuntes]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/presentations/PAT04_SVM_new.pdf)
 * Teoría sobre SVM [[Paper]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/presentations/PAT04_SVM_Theory.pdf)
 * Ejemplo [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_Classifier_SVM.m)
+
+
+### Clase 15: Ju. 02/05/19 (Secciones 4.6)
+* Teoría sobre SVM [[Paper]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/papers/PAT04_SupportVectorMachines.pdf)
+* Ejemplo SVM con distintos kernels [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_Classifier_SVM_Kernels.m)
+* Redes Neuronales [[Apuntes]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/presentations/PAT04_RedesNeuronales_Apuntes.pdf)[[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/presentations/PAT04_NeuralNetworks.pptx)[[Paper]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/papers/PAT04_NeuralNetworks.pdf)
+* Estimación parámetros no-lineales [[Apuntes]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/presentations/PAT04_EstimacionLin_NoLin.pdf)
+* Ejemplo estimación no-lineal [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_EstimacionNoLineal.m)
+* Ejemplo red neuronal básica [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_basic_nn.m)
