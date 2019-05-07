@@ -118,3 +118,8 @@
 * Ejemplo estimación no-lineal [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_EstimacionNoLineal.m)
 * Ejemplo red neuronal básica [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_basic_nn.m)[[Función de error]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_nnerror.m)[[Función de evaluación de la NN]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_nntest.m)
 * Tutorial de SVM en Python [[YouTube]](https://www.youtube.com/watch?v=N1vOgolbjSc)
+
+### Clase 16: Ju. 07/05/19 (Secciones 4.6)
+* Libro Neural Networks and Deep Learning [[Book]](https://link.springer.com/book/10.1007%2F978-3-319-94463-0)
+* Back-propagation [[Apuntes]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/presentations/PAT04_BackPropagation.pdf)
+* Ejemplo de Redes Neuronales [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_Classifier_NN.m)
