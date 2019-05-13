@@ -119,11 +119,14 @@
 * Ejemplo red neuronal básica [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_basic_nn.m)[[Función de error]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_nnerror.m)[[Función de evaluación de la NN]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_nntest.m)
 * Tutorial de SVM en Python [[YouTube]](https://www.youtube.com/watch?v=N1vOgolbjSc)
 
-### Clase 16: Ju. 07/05/19 (Sección 4.7)
+### Clase 16: Ma. 07/05/19 (Sección 4.7)
 * Libro Neural Networks and Deep Learning [[Book]](https://link.springer.com/book/10.1007%2F978-3-319-94463-0)
 * Back-propagation [[Apuntes]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/presentations/PAT04_BackPropagation.pdf)
 * Ejemplo de Redes Neuronales [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_Classifier_NN.m)
 
-### Clase 17: Ma. 09/05/19 (Sección 4.7)
+### Clase 17: Ju. 09/05/19 (Sección 4.7)
 * Deep Learning [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/presentations/PAT04_CNN.pptx)
 * Ejemplo clasificación ojos vs. nariz [[Python]](https://github.com/domingomery/patrones/tree/master/clases/Cap04_Clasificacion/python/eyenose)
+
+### Clase 18: Ma. 14/05/19 (Capítulos 1-4)
+* Ejercicio reconocimiento objetos en imágenes de Rayos X [[PDF]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/presentations/PAT04_EjercicioClassification.pdf)[[Datos]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/images/xray.zip)
