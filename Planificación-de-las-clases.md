@@ -130,3 +130,9 @@
 
 ### Clase 18: Ma. 14/05/19 (Capítulos 1-4)
 * Ejercicio reconocimiento objetos en imágenes de Rayos X [[PDF]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/presentations/PAT04_EjercicioClassification.pdf)[[Datos]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/images/xray.zip)
+
+### Clase 19: Ju. 16/05/19 (Capítulo 5)
+* Matriz de Confusión [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap05_Evaluacion/presentations/PAT05_ConfusionMatrix.pptx)
+* Estimación de Accuracy [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap05_Evaluacion/presentations/PAT05_AccuracyEstimation.pptx)
+* Ejemplo clasificación ojos vs. nariz [[Python]](https://github.com/domingomery/patrones/tree/master/clases/Cap04_Clasificacion/python/eyenose)
+
