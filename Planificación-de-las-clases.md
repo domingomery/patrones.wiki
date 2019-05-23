@@ -139,7 +139,16 @@
 * Ejemplo Cross Validation [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap05_Evaluacion/matlab/PAT05_Evaluation_CrossValidation.m)
 * Ejemploo Leave-one-out (Jackknife) [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap05_Evaluacion/matlab/PAT05_Evaluation_JackKnife.m)
 
-### Clase 20: Ju. 23/05/19 (Capítulo 5)
+
+### Clase 20: Ju. 23/05/19 (Capítulo 2)
+* Detección de peatones [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/presentations/PAT02_HoG_HumanDetection.pptx)
+* SIFT [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/presentations/PAT02_SIFT_ObjectDetection.pptx)
+* Ejemplo Keypoints [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/matlab/PAT02_SIFT_DoG_Keypoints.m)
+* Ejemplo SIFT matching [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/matlab/PAT02_SIFT.m)
+
+
+
+### Clase 21: Ma. 28/05/19 (Capítulo 5)
 * Intervalos de confianza [[Apuntes]](https://github.com/domingomery/patrones/blob/master/clases/Cap05_Evaluacion/presentations/PAT05_IntervalosConfianza.pdf)
 * Teorema del límite central [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap05_Evaluacion/matlab/PAT05_TeoremaLimCentral.m)
 * Distribución de Bernoulli [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap05_Evaluacion/matlab/PAT05_Bernoulli.m)
