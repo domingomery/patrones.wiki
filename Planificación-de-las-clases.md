@@ -146,9 +146,12 @@
 * Ejemplo Keypoints [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/matlab/PAT02_SIFT_DoG_Keypoints.m)
 * Ejemplo SIFT matching [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap02_Extraccion_de_Caracteristicas/matlab/PAT02_SIFT.m)
 
+### Clase 21: Ma. 28/05/19 (Proyecto)
+* Face Verification para el proyecto[[Apuntes]](https://github.com/domingomery/patrones/blob/master/clases/Cap07_Aplicaciones/presentations/PAT07_FaceVerification.pdf)
+% Deep Face (VGG-Face) [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap07_Aplicaciones/presentations/PAT07_DeepFace.pptx)
 
 
-### Clase 21: Ma. 28/05/19 (Capítulo 5)
+### Clase 22: Ma. 04/06/19 (Capítulo 5)
 * Intervalos de confianza [[Apuntes]](https://github.com/domingomery/patrones/blob/master/clases/Cap05_Evaluacion/presentations/PAT05_IntervalosConfianza.pdf)
 * Teorema del límite central [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap05_Evaluacion/matlab/PAT05_TeoremaLimCentral.m)
 * Distribución de Bernoulli [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap05_Evaluacion/matlab/PAT05_Bernoulli.m)
