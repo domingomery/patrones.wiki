@@ -148,7 +148,7 @@
 
 ### Clase 21: Ma. 28/05/19 (Proyecto)
 * Face Verification para el proyecto[[Apuntes]](https://github.com/domingomery/patrones/blob/master/clases/Cap07_Aplicaciones/presentations/PAT07_FaceVerification.pdf)
-% Deep Face (VGG-Face) [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap07_Aplicaciones/presentations/PAT07_DeepFace.pptx)
+* Deep Face (VGG-Face) [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap07_Aplicaciones/presentations/PAT07_DeepFace.pptx)
 
 
 ### Clase 22: Ma. 04/06/19 (Capítulo 5)
