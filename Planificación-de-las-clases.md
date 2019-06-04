@@ -164,6 +164,8 @@
 
 
 
+### Clase 23: Ju. 06/06/19 (Capítulo 6)
+* Trabajo en grupos - Avances del proyecto
 
 ### Clase 24: Ma. 11/06/19 (Capítulo 6)
 * Intervalos de confianza [[Apuntes]](https://github.com/domingomery/patrones/blob/master/clases/Cap05_Evaluacion/presentations/PAT05_IntervalosConfianza.pdf)
