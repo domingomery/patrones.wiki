@@ -150,8 +150,22 @@
 * Face Verification para el proyecto[[Apuntes]](https://github.com/domingomery/patrones/blob/master/clases/Cap07_Aplicaciones/presentations/PAT07_FaceVerification.pdf)
 * Deep Face (VGG-Face) [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap07_Aplicaciones/presentations/PAT07_DeepFace.pptx)
 
+### Clase 22: Ma. 04/06/19 (Capítulo 6)
+* Clustering: K-Means [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap06_Clustering/presentations/PAT06_KMeans.pptx)
+* Clustering: Hierarchic [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap06_Clustering/presentations/PAT06_Hierarchic.pptx)
+* Clustering: Mixture of Gaussians [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap06_Clustering/presentations/PAT06_GaussMix.pptx)
+* Clustering: Mean Shift [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap06_Clustering/presentations/PAT06_MeanShift.pptx)
+* BoW: Bag of Words [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap06_Clustering/presentations/PAT06_BoW.pptx)
+* Ejemplo K-Means [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap06_Clustering/matlab/PAT06_kmeans.m)
+* Ejemplo de Segmentación con K-Means [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap06_Clustering/matlab/PAT06_kmeans_segmentation.m)
+* Ejemplo Mean Shift [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap06_Clustering/matlab/PAT06_MeanShift.m)
+* Ejemplo BoW [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap06_Clustering/matlab/PAT06_BoW.m)
 
-### Clase 22: Ma. 04/06/19 (Capítulo 5)
+
+
+
+
+### Clase 24: Ma. 11/06/19 (Capítulo 6)
 * Intervalos de confianza [[Apuntes]](https://github.com/domingomery/patrones/blob/master/clases/Cap05_Evaluacion/presentations/PAT05_IntervalosConfianza.pdf)
 * Teorema del límite central [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap05_Evaluacion/matlab/PAT05_TeoremaLimCentral.m)
 * Distribución de Bernoulli [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap05_Evaluacion/matlab/PAT05_Bernoulli.m)
