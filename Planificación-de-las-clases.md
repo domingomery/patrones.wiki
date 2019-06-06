@@ -166,7 +166,10 @@
 
 ### Clase 23: Ju. 06/06/19 (Capítulo 6)
 * Trabajo en grupos - Avances del proyecto
-* Face Matchers [[Python:Library-1]](https://github.com/vitoralbiero/face_matching)[[Python:Library-2]](https://github.com/evd995/face_recognition_toolbox)[[Matlab]](http://www.vlfeat.org/matconvnet/pretrained/)
+* Face Matchers 
+- [[Python:Library-1]](https://github.com/vitoralbiero/face_matching)
+- [[Python:Library-2]](https://github.com/evd995/face_recognition_toolbox)
+- [[Matlab]](http://www.vlfeat.org/matconvnet/pretrained/)
 * Metric Learning [[Python]](https://github.com/metric-learn/metric-learn)[[Matlab:Library-1]](https://www.cs.cmu.edu/~liuy/distlearn.htm)[[Matlab:Library-2]](https://bitbucket.org/mlcircus/lmnn/downloads)
 
 
