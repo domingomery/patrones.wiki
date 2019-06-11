@@ -176,9 +176,8 @@
 - by Kilian Weinberger[[Matlab:Library-2]](https://bitbucket.org/mlcircus/lmnn/downloads)
 
 
-### Clase 24: Ma. 11/06/19 (Capítulo 6)
-* Intervalos de confianza [[Apuntes]](https://github.com/domingomery/patrones/blob/master/clases/Cap05_Evaluacion/presentations/PAT05_IntervalosConfianza.pdf)
-* Teorema del límite central [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap05_Evaluacion/matlab/PAT05_TeoremaLimCentral.m)
-* Distribución de Bernoulli [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap05_Evaluacion/matlab/PAT05_Bernoulli.m)
-* Distribución Normal vs. t-Student [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap05_Evaluacion/matlab/PAT05_normal_vs_t.m)
-* Ejemplo intervalos de confianza [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap05_Evaluacion/matlab/PAT05_CrossVal_InvConfianza.m)
+### Clase 24: Ma. 11/06/19 Aplicaciones (Capítulo 7)
+* Sparse representasions [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/presentations/PAT04_SparseRepresentations.pptx)
+* Ejemplo SRC [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_SRC_faces.m)
+* Ejemplos de estrategias de clasificación usando Sparse Representations [[Matlab-a]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_sparse_classification_a.m)[[Matlab-b]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_sparse_classification_b.m)[[Matlab-c]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_sparse_classification_c.m)
+
