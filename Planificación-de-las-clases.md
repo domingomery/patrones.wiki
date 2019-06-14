@@ -181,3 +181,6 @@
 * Ejemplo SRC [[Matlab]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_SRC_faces.m)
 * Ejemplos de estrategias de clasificación usando Sparse Representations [[Matlab-a]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_sparse_classification_a.m)[[Matlab-b]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_sparse_classification_b.m)[[Matlab-c]](https://github.com/domingomery/patrones/blob/master/clases/Cap04_Clasificacion/matlab/PAT04_sparse_classification_c.m)
 
+### Clase 25: Ju. 13/06/19 (Capítulo 7)
+* Trabajo en grupos - Avances del proyecto
+* Explicación de curve Genuine-Impostor y factor d-prime [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap05_Evaluacion/presentations/PAT05_Genuine_Impostor.pptx)
