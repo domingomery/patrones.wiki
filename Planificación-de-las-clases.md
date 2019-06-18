@@ -184,3 +184,10 @@
 ### Clase 25: Ju. 13/06/19 (Capítulo 7)
 * Trabajo en grupos - Avances del proyecto
 * Explicación de curve Genuine-Impostor y factor d-prime [[PPT]](https://github.com/domingomery/patrones/blob/master/clases/Cap05_Evaluacion/presentations/PAT05_Genuine_Impostor.pptx)
+
+### Clase 26: Ju. 18/06/19
+* Presentación de avances de proyecto
+
+### Clase 27: Ju. 20/06/19
+* Presentación de avances de proyecto
+
