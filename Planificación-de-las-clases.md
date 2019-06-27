@@ -189,5 +189,4 @@
 * Presentación de avances de proyecto
 
 ### Clase 27: Ju. 20/06/19
-* Presentación de avances de proyecto
-
+* Presentación de avances de proyecto [[PDF]](https://github.com/domingomery/patrones/blob/master/clases/Cap07_Aplicaciones/presentations/PAT07_PresentacionesProyecto.pdf)
