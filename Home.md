@@ -1,4 +1,4 @@
-(esta wiki esta obsoleta, por favor ver [readme](https://github.com/domingomery/patrones)
+(esta wiki esta obsoleta, por favor ver [readme](https://github.com/domingomery/patrones))
 
 # Contenido del Curso
 
